@@ -184,17 +184,17 @@ header .menu_open {
     z-index: 11;
   }
   #visual .visual_txt h2 {
-    font-size: 5vh;
+    font-size: 38px;
     padding-bottom: 10px;
     letter-spacing: -2px;
   }
   #visual .visual_txt p:nth-of-type(1) {
     padding-bottom: 50px;
-    font-size: 3vh;
+    font-size: 15px;
     letter-spacing: -2px;
   }
   #visual .visual_txt p:nth-of-type(2) {
-    font-size: 6vh;
+    font-size: 30px;
   }
   /* 비주얼 셋인터벌 setinterval */
   #visual .visual_txt_eng {
@@ -221,17 +221,17 @@ header .menu_open {
     width: 50%;
   }
   #con01 .con01_wrap p:nth-of-type(1) {
-    font-size: 4vh;
+    font-size: 25px;
     letter-spacing: -3px;
     margin-bottom: 50px;
   }
   #con01 .con01_wrap p:nth-of-type(2) {
-    font-size: 3vh;
+    font-size: 15px;
     font-weight: bold;
     margin-bottom: 20px;
   }
   #con01 .con01_wrap p:nth-of-type(3) {
-    font-size: 3vh;
+    font-size: 15px;
     letter-spacing: -1px;
   }
   #con01 {
@@ -375,7 +375,7 @@ header .menu_open {
   /* con02 */
   #con02 {
     width: 100%;
-    padding: 50px 0px;
+    padding: 20px 0px;
     height: 500px;
   }
   #con02 ul li {
@@ -387,11 +387,11 @@ header .menu_open {
     object-fit: cover;
   }
   #con02 li p {
-    font-size: 4vh;
+    font-size: 20px;
   }
   #con02 .banner p,
   .banner a {
-    font-size: 2.5vh;
+    font-size: 12px;
   }
   #con02 .banner {
     position: relative;
@@ -494,7 +494,7 @@ header .menu_open {
     height: 575px;
   }
   #con03 .indoor img {
-    width: 500px;
+    width: 95%;
     height: 500px;
   }
   #con03 .elements img:nth-of-type(1) {
@@ -523,13 +523,13 @@ header .menu_open {
     text-align: center;
   }
   #con03 .con03_txt h3 {
-    font-size: 4vh;
+    font-size: 180%;
     color: #663924;
     letter-spacing: -4px;
     margin-bottom: 30px;
   }
   #con03 .con03_txt .con03_txt01 {
-    font-size: 2.3vh;
+    font-size: 90%;
     color: #663924;
     letter-spacing: -2px;
     margin-bottom: 30px;
@@ -553,7 +553,7 @@ header .menu_open {
     color: #2d1b24;
     font-weight: bold;
     letter-spacing: -1px;
-    font-size: 3vh;
+    font-size: 20px;
     margin: 0px 5px;
   }
   /* 박스 호버 */
@@ -741,8 +741,8 @@ header .menu_open {
     width: calc(100% / 3);
   }
   #con04 .feed img {
-    width: 20vh;
-    height: 20vh;
+    width: 110px;
+    height: 110px;
     overflow: hidden;
     object-fit: cover;
   }
@@ -791,17 +791,17 @@ header .menu_open {
   }
   #con04 .feed02 {
     position: absolute;
-    top: 88%;
+    top: 80%;
     left: 50%;
-    transform: translate(-50%, -88%);
+    transform: translate(-50%, -80%);
     overflow: hidden;
   }
   #con04 .feed02 li {
     width: calc(100% / 3);
   }
   #con04 .feed02 img {
-    width: 20vh;
-    height: 20vh;
+    width: 110px;
+    height: 110px;
     object-fit: cover;
   }
   /* 사진 넘기는 효과 1*/
@@ -952,15 +952,15 @@ header .menu_open {
   }
   #con04 .alarm01 {
     position: absolute;
-    top: 50%;
+    top: 40%;
     left: 0%;
-    transform: translate(-0%, -50%);
+    transform: translate(-0%, -40%);
   }
   #con04 .alarm02 {
     position: absolute;
-    top: 80%;
+    top: 75%;
     right: 5%;
-    transform: translate(-5%, -80%);
+    transform: translate(-5%, -75%);
   }
   /* 알람 스크롤 제이쿼리 */
   #con04 .alarm01 {
@@ -1015,7 +1015,7 @@ header .menu_open {
     margin: 0px auto;
   }
   #con05 .map_img {
-    width: 500px;
+    width: 95%;
     height: 300px;
     margin: 0px auto;
   }
@@ -1808,8 +1808,8 @@ header .menu_open {
     width: calc((100% - 20px) / 3);
   }
   #con04 .feed img {
-    width: 25vh;
-    height: 25vh;
+    width: 130px;
+    height: 130px;
     overflow: hidden;
     object-fit: cover;
   }
@@ -1858,17 +1858,17 @@ header .menu_open {
   }
   #con04 .feed02 {
     position: absolute;
-    top: 60%;
+    top: 65%;
     left: 50%;
-    transform: translate(-50%, -60%);
+    transform: translate(-50%, -65%);
     overflow: hidden;
   }
   #con04 .feed02 li {
     width: calc((100% - 20px) / 3);
   }
   #con04 .feed02 img {
-    width: 25vh;
-    height: 25vh;
+    width: 130px;
+    height: 130px;
     object-fit: cover;
   }
   /* 사진 넘기는 효과 1*/
@@ -2079,8 +2079,8 @@ header .menu_open {
   }
 
   #con05 .map_img {
-    width: 550px;
-    height: 300px;
+    width: 580px;
+    height: 400px;
   }
   #con05 .map_detail .map_detailtop {
     font-size: 15px;
@@ -3078,15 +3078,15 @@ header .menu_open {
   }
   #con04 .alarm01 {
     position: absolute;
-    top: 60%;
+    top: 50%;
     left: 40%;
-    transform: translate(-40%, -60%);
+    transform: translate(-40%, -50%);
   }
   #con04 .alarm02 {
     position: absolute;
-    top: 40%;
+    top: 30%;
     right: 2%;
-    transform: translate(-2%, -40%);
+    transform: translate(-2%, -30%);
   }
   /* 알람 스크롤 제이쿼리 */
   #con04 .alarm01 {
