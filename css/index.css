@@ -51,7 +51,11 @@ header .menu_open {
   }
 
   header img {
+<<<<<<< HEAD
     width: 150px;
+=======
+    width: 200px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
 
   header .menu_bar,
@@ -69,8 +73,11 @@ header .menu_open {
   header .menu_bar {
     display: block;
     z-index: 10001;
+<<<<<<< HEAD
     font-size:25px
 
+=======
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
 
   /* 숨겨진 메뉴창 */
@@ -88,11 +95,17 @@ header .menu_open {
     visibility: hidden;
   }
 
+<<<<<<< HEAD
 
   header .menu_openbar {
     display: none;
     z-index: 10002;
     font-size:25px
+=======
+  header .menu_openbar {
+    display: none;
+    z-index: 10002;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
 
   header .menu_open ul {
@@ -405,9 +418,15 @@ header .menu_open {
     display: flex;
     align-items: center;
     position: absolute;
+<<<<<<< HEAD
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+=======
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
   #con02 .class_list li:nth-of-type(2) .more p,
   #con02 .class_list li:nth-of-type(8) .more p,
@@ -416,6 +435,7 @@ header .menu_open {
     display: flex;
     align-items: center;
     position: absolute;
+<<<<<<< HEAD
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
@@ -428,6 +448,11 @@ header .menu_open {
     top: 50%;
     left: 40%;
     transform: translate(-40%, -50%);
+=======
+    top: 30%;
+    left: 30%;
+    transform: translate(-30%, -30%);
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
   #con02 .class_list li:nth-of-type(3) .more p,
   #con02 .class_list li:nth-of-type(5) .more p {
@@ -435,14 +460,24 @@ header .menu_open {
     display: flex;
     align-items: center;
     position: absolute;
+<<<<<<< HEAD
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+=======
+    top: 30%;
+    left: 40%;
+    transform: translate(-40%, -30%);
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
   #con02 .more a {
     color: white;
     position: absolute;
+<<<<<<< HEAD
     top: 50%;
+=======
+    top: 30%;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     left: 90%;
     transform: translate(-90%, -30%);
   }
@@ -488,13 +523,18 @@ header .menu_open {
     opacity: 0;
   } /* 제목 접힘 */
   #con02 li.on .banner {
+<<<<<<< HEAD
     height: 70px;
+=======
+    height: 100px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   } /* 배너 펼침 */
 
   /* ── 지나간 항목(passed): 흐리게 ── */
   #con02 li.passed {
     opacity: 0.35;
   }
+<<<<<<< HEAD
   #con02 .class_wrap {
     width: 92%;
     height: 400px;               
@@ -511,6 +551,8 @@ header .menu_open {
     height: 120px;
   }
   
+=======
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   /* con03 */
   #con03 {
     width: 100%;
@@ -520,6 +562,7 @@ header .menu_open {
   #con03 .indoor {
     padding-top: 100px;
     text-align: center;
+<<<<<<< HEAD
     height: 475px;
   }
   #con03 .indoor img {
@@ -551,6 +594,38 @@ header .menu_open {
     transform: translate(-50%, -90%);
     text-align: center;
     width:90%
+=======
+    height: 575px;
+  }
+  #con03 .indoor img {
+    width: 95%;
+    height: 500px;
+  }
+  #con03 .elements img:nth-of-type(1) {
+    position: absolute;
+    top: 19%;
+    left: 42%;
+    width: 16vh;
+  }
+  #con03 .elements img:nth-of-type(2) {
+    position: absolute;
+    top: 70%;
+    left: 10%;
+    width: 20vh;
+  }
+  #con03 .elements img:nth-of-type(3) {
+    position: absolute;
+    top: 72%;
+    right: 20%;
+    width: 20vh;
+  }
+  #con03 .con03_txt {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -80%);
+    text-align: center;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
   #con03 .con03_txt h3 {
     font-size: 180%;
@@ -559,7 +634,11 @@ header .menu_open {
     margin-bottom: 30px;
   }
   #con03 .con03_txt .con03_txt01 {
+<<<<<<< HEAD
     font-size: 80%;
+=======
+    font-size: 90%;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     color: #663924;
     letter-spacing: -2px;
     margin-bottom: 30px;
@@ -567,7 +646,11 @@ header .menu_open {
   }
   #con03 .naver_btn {
     background-color: #f9e8d4;
+<<<<<<< HEAD
     width: 180px;
+=======
+    width: 250px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     height: 50px;
     display: flex;
     align-items: center;
@@ -583,7 +666,11 @@ header .menu_open {
     color: #2d1b24;
     font-weight: bold;
     letter-spacing: -1px;
+<<<<<<< HEAD
     font-size: 14px;
+=======
+    font-size: 20px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     margin: 0px 5px;
   }
   /* 박스 호버 */
@@ -592,7 +679,11 @@ header .menu_open {
   }
   /* 화살표 호버 */
   #con03 .naver_btn i {
+<<<<<<< HEAD
     visibility: hidden; font-size:12px
+=======
+    visibility: hidden;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
   #con03 .naver_btn:hover i {
     animation: go 2s ease;
@@ -604,6 +695,7 @@ header .menu_open {
     }
 
     30% {
+<<<<<<< HEAD
       transform: translateX(10px);
     }
 
@@ -613,6 +705,17 @@ header .menu_open {
 
     70% {
       transform: translateX(10px);
+=======
+      transform: translateX(20px);
+    }
+
+    50% {
+      transform: translateX(10px);
+    }
+
+    70% {
+      transform: translateX(20px);
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     }
 
     100% {
@@ -692,7 +795,11 @@ header .menu_open {
   #con03 .con03_txt {
     translate: 0 50px;
     opacity: 0;
+<<<<<<< HEAD
     transition: 2s;
+=======
+    transition: 3.5s;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
   #con03 .con03_txt.active {
     translate: 0 0;
@@ -738,7 +845,11 @@ header .menu_open {
 
   #con04 .insta_box {
     background-color: #f3f3f3;
+<<<<<<< HEAD
     width:80%;
+=======
+    width: 450px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     border-radius: 25px;
     margin: 0px auto;
     height: 450px;
@@ -935,34 +1046,57 @@ header .menu_open {
   }
   #con04 .alarm01_bg {
     background-color: #ffffff;
+<<<<<<< HEAD
     width: 250px;
     height: 80px;
+=======
+    width: 300px;
+    height: 100px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     border-radius: 25px;
     opacity: 80%;
   }
   .alarm02_bg {
     background-color: #ffffff;
+<<<<<<< HEAD
     width: 250px;
     height: 80px;
+=======
+    width: 300px;
+    height: 100px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     border-radius: 25px;
     opacity: 80%;
   }
   /* 프로필 */
   #con04 .alarm01 img,
   .alarm02 img {
+<<<<<<< HEAD
     width: 50px;
     height: 50px;
+=======
+    width: 70px;
+    height: 70px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
   #con04 .alarm01 p,
   .alarm02 p {
     font-weight: bold;
     margin-bottom: 10px;
     letter-spacing: -1px;
+<<<<<<< HEAD
     font-size: 10px;
   }
   #con04 .alarm01 p:last-child {
     font-weight: normal;
     font-size: 7px
+=======
+    font-size: 12px;
+  }
+  #con04 .alarm01 p:last-child {
+    font-weight: normal;
+    font-size: 9px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   }
   /* 글씨 위치 조정 */
   #con04 .alarm01,
@@ -1568,7 +1702,11 @@ header .menu_open {
     opacity: 0;
   } /* 제목 접힘 */
   #con02 li.on .banner {
+<<<<<<< HEAD
     height: 70px;
+=======
+    height: 100px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   } /* 배너 펼침 */
 
   /* ── 지나간 항목(passed): 흐리게 ── */
@@ -2632,7 +2770,11 @@ header .menu_open {
     opacity: 0;
   } /* 제목 접힘 */
   #con02 li.on .banner {
+<<<<<<< HEAD
     height: 70px;
+=======
+    height: 100px;
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   } /* 배너 펼침 */
 
   /* ── 지나간 항목(passed): 흐리게 ── */

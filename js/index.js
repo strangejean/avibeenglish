@@ -33,6 +33,7 @@ $(function () {
     }
   });
   // con02
+<<<<<<< HEAD
    // con02 휠/터치 메뉴
   let current = -1;
   let locked = false;
@@ -43,27 +44,60 @@ $(function () {
     if (!down && current == -1) return false;
     if (locked) return true;
 
+=======
+  // con02 휠 메뉴
+  let current = -1;
+  let locked = false;
+
+  $("#con02").on("wheel", function (e) {
+    let down = e.originalEvent.deltaY > 0;
+
+    if (down && current == 8) return;
+    if (!down && current == -1) return;
+
+    e.preventDefault();
+    if (locked) return;
+
+    // 1. 번호 바꾸기
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     if (down) {
       current = current + 1;
     } else {
       current = current - 1;
     }
 
+<<<<<<< HEAD
     $("#con02 .class_list li").removeClass("on passed");
 
+=======
+    // 2. 클래스 전부 지우기
+    $("#con02 .class_list li").removeClass("on passed");
+
+    // 3. 현재 번호에 active, 앞 번호들에 passed
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     if (current >= 0) {
       $("#con02 .class_list li").eq(current).addClass("on");
       $("#con02 .class_list li").slice(0, current).addClass("passed");
     }
 
+<<<<<<< HEAD
     // 한 줄 높이를 직접 재기 (제목 + padding = 80px)
     if (current > 2) {
       let row = $("#con02 .class_list li").eq(0).outerHeight();
       $("#con02 .class_list").css("transform", "translateY(" + -(current - 2) * row + "px)");
+=======
+    // 4. 3번째 줄부터는 리스트를 한 칸(60px)씩 위로 밀기
+    if (current > 2) {
+      $("#con02 .class_list").css(
+        "transform",
+        "translateY(" + -(current - 2) * 90 + "px)",
+      );
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
     } else {
       $("#con02 .class_list").css("transform", "translateY(0)");
     }
 
+<<<<<<< HEAD
     locked = true;
     setTimeout(function () {
       locked = false;
@@ -106,6 +140,14 @@ $(function () {
     },
     { passive: false },
   );
+=======
+    // 5. 0.7초 잠금
+    locked = true;
+    setTimeout(function () {
+      locked = false;
+    }, 600);
+  });
+>>>>>>> 4bb805c4240aa2677e58bad14737569e0b6529b7
   // con03 요소
   // con03 요소 다가오는 효과
   $(window).on("scroll", function () {
