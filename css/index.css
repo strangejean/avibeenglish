@@ -1270,17 +1270,17 @@ header .menu_open {
     z-index: 11;
   }
   #visual .visual_txt h2 {
-    font-size: 12vh;
+    font-size: 65px;
     padding-bottom: 10px;
     letter-spacing: -2px;
   }
   #visual .visual_txt p:nth-of-type(1) {
     padding-bottom: 50px;
-    font-size: 4vh;
+    font-size: 25px;
     letter-spacing: -2px;
   }
   #visual .visual_txt p:nth-of-type(2) {
-    font-size: 11vh;
+    font-size: 35px;
   }
   /* 비주얼 셋인터벌 setinterval */
   #visual .visual_txt_eng {
