@@ -133,7 +133,7 @@ $(function () {
     let sc = $(window).scrollTop();
     let pos = $("#con03 .con03_txt").offset().top;
     // console.log(pos);
-    if (sc >= pos - 400) {
+    if (sc >= pos - 1000) {
       $("#con03 .con03_txt ").addClass("active");
     } else {
       $("#con03 .con03_txt").removeClass("active");

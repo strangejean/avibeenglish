@@ -157,6 +157,9 @@ header .menu_open {
     width: 100%;
     position: relative;
   }
+  #visual .visual_txt {
+    width: 100%;
+  }
   #visual .visual_video {
     width: 100%;
     height: 700px;
@@ -554,7 +557,7 @@ header .menu_open {
     width: 90%;
   }
   #con03 .con03_txt h3 {
-    font-size: 180%;
+    font-size: 150%;
     color: #663924;
     letter-spacing: -4px;
     margin-bottom: 30px;
@@ -743,7 +746,7 @@ header .menu_open {
     width: 80%;
     border-radius: 25px;
     margin: 0px auto;
-    height: 500px;
+    height: 100%;
     margin-top: 80px;
     overflow: hidden;
   }
@@ -823,9 +826,9 @@ header .menu_open {
   }
   #con04 .feed02 {
     position: absolute;
-    top: 60%;
+    top: 100%;
     left: 50%;
-    transform: translate(-50%, -60%);
+    transform: translate(-50%, -100%);
     overflow: hidden;
   }
   #con04 .feed02 li {
