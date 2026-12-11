@@ -2,6 +2,7 @@
   margin: 0px;
   padding: 0px;
   box-sizing: border-box;
+  word-break: keep-all;
 }
 ul {
   list-style: none;
@@ -157,9 +158,7 @@ header .menu_open {
     width: 100%;
     position: relative;
   }
-  #visual .visual_txt {
-    width: 100%;
-  }
+
   #visual .visual_video {
     width: 100%;
     height: 700px;
@@ -188,6 +187,7 @@ header .menu_open {
     text-align: center;
     z-index: 11;
     width: 100%;
+    padding: 0 5%;
   }
   #visual .visual_txt h2 {
     font-size: 38px;
@@ -213,6 +213,7 @@ header .menu_open {
     z-index: 11;
     display: none;
     width: 100%;
+    padding: 0 5%;
   }
   /* con01 */
   #con01 {
@@ -933,6 +934,17 @@ header .menu_open {
   #con04 .feed02 li:nth-of-type(9):hover img {
     clip-path: inset(0 0 0 0);
     font-weight: bold;
+  }
+  /* 모바일 */
+  /* 터치 기기(폰, 태블릿)에서만 적용 */
+  @media (hover: none) {
+    #con04 .feed02 li:not(:nth-of-type(3)):not(:nth-of-type(4)):hover img {
+      clip-path: inset(0 0 0 100%);
+    }
+
+    #con04 .feed02 li.show:not(:nth-of-type(3)):not(:nth-of-type(4)) img {
+      clip-path: inset(0 0 0 0);
+    }
   }
   /* 인스타 알람 */
   #con04 .alarm01_detail,

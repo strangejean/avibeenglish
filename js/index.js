@@ -195,6 +195,13 @@ $(function () {
       $("#con04 .alarm02").removeClass("up");
     }
   });
+  // con04 인스타 사진: 터치 기기에서 탭하면 넘기기
+  $("#con04 .feed02 li").on("click", function () {
+    if (window.matchMedia("(hover: none)").matches) {
+      // 터치 기기일 때만
+      $(this).toggleClass("show");
+    }
+  });
   // con05  맵 스크롤
 
   $(window).on("scroll", function () {
