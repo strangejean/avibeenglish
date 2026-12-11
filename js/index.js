@@ -33,51 +33,82 @@ $(function () {
     }
   });
   // con02
-  // con02 휠 메뉴
+  // con02 휠/터치 메뉴
   let current = -1;
   let locked = false;
 
-  $("#con02").on("wheel", function (e) {
-    let down = e.originalEvent.deltaY > 0;
+  // 한 칸 이동. 끝이라 처리 못 하면 false (→ 페이지가 그대로 스크롤됨)
+  function move(down) {
+    if (down && current == 8) return false;
+    if (!down && current == -1) return false;
+    if (locked) return true;
 
-    if (down && current == 8) return;
-    if (!down && current == -1) return;
-
-    e.preventDefault();
-    if (locked) return;
-
-    // 1. 번호 바꾸기
     if (down) {
       current = current + 1;
     } else {
       current = current - 1;
     }
 
-    // 2. 클래스 전부 지우기
     $("#con02 .class_list li").removeClass("on passed");
 
-    // 3. 현재 번호에 active, 앞 번호들에 passed
     if (current >= 0) {
       $("#con02 .class_list li").eq(current).addClass("on");
       $("#con02 .class_list li").slice(0, current).addClass("passed");
     }
 
-    // 4. 3번째 줄부터는 리스트를 한 칸(60px)씩 위로 밀기
+    // 한 줄 높이를 직접 재기 (제목 + padding = 80px)
     if (current > 2) {
+      let row = $("#con02 .class_list li").eq(0).outerHeight();
       $("#con02 .class_list").css(
         "transform",
-        "translateY(" + -(current - 2) * 90 + "px)",
+        "translateY(" + -(current - 2) * row + "px)",
       );
     } else {
       $("#con02 .class_list").css("transform", "translateY(0)");
     }
 
-    // 5. 0.7초 잠금
     locked = true;
     setTimeout(function () {
       locked = false;
-    }, 600);
+    }, 700);
+    return true;
+  }
+
+  // PC: 휠
+  $("#con02").on("wheel", function (e) {
+    let down = e.originalEvent.deltaY > 0;
+    if (move(down)) {
+      e.preventDefault();
+    }
   });
+
+  // 모바일: 스와이프
+  let startY = 0;
+  let sec = document.getElementById("con02");
+
+  sec.addEventListener("touchstart", function (e) {
+    startY = e.touches[0].clientY;
+  });
+
+  sec.addEventListener(
+    "touchmove",
+    function (e) {
+      let y = e.touches[0].clientY;
+      let diff = startY - y;
+      let down = diff > 0;
+
+      if (down && current == 8) return;
+      if (!down && current == -1) return;
+
+      e.preventDefault();
+
+      if (Math.abs(diff) > 30) {
+        move(down);
+        startY = y;
+      }
+    },
+    { passive: false },
+  );
   // con03 요소
   // con03 요소 다가오는 효과
   $(window).on("scroll", function () {
