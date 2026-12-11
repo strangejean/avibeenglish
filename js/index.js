@@ -102,6 +102,12 @@ $(function () {
 
       e.preventDefault();
 
+      if (locked) {
+        // 애니메이션 중이면 기준점만 갱신
+        startY = y;
+        return;
+      }
+
       if (Math.abs(diff) > 30) {
         move(down);
         startY = y;

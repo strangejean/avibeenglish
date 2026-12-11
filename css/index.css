@@ -502,13 +502,16 @@ header .menu_open {
     line-height: 60px;
     font-size: 18px;
   }
-  #con02 .banner img {
-    height: 120px;
+  #con02 li img {
+    height: 70px;
+    object-fit: cover;
   }
-  #con02 li.active .banner {
-    height: 120px;
+  #con02 li.on .banner {
+    height: 70px;
   }
-
+  #con02 .class_wrap.lock {
+    touch-action: none; /* 이 영역에서는 브라우저 스크롤 금지 */
+  }
   /* con03 */
   #con03 {
     width: 100%;
@@ -740,7 +743,7 @@ header .menu_open {
     width: 80%;
     border-radius: 25px;
     margin: 0px auto;
-    height: 450px;
+    height: 500px;
     margin-top: 80px;
     overflow: hidden;
   }
@@ -758,20 +761,20 @@ header .menu_open {
   }
   #con04 ul {
     display: flex;
-    /* gap: 2px; */
+    gap: 8px;
     flex-wrap: wrap;
     width: 90%;
     justify-content: center;
     align-items: center;
     margin: 0px auto;
-    padding-top: 10px;
+    padding-top: 15px;
   }
   #con04 .feed li {
-    width: calc(100% / 3);
+    width: calc((100% - 16px) / 3);
   }
   #con04 .feed img {
-    width: 110px;
-    height: 110px;
+    width: 100%;
+    height: 100%;
     overflow: hidden;
     object-fit: cover;
   }
@@ -820,18 +823,19 @@ header .menu_open {
   }
   #con04 .feed02 {
     position: absolute;
-    top: 80%;
+    top: 60%;
     left: 50%;
-    transform: translate(-50%, -80%);
+    transform: translate(-50%, -60%);
     overflow: hidden;
   }
   #con04 .feed02 li {
-    width: calc(100% / 3);
+    width: calc((100% - 16px) / 3);
   }
   #con04 .feed02 img {
-    width: 110px;
-    height: 110px;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
+    overflow: hidden;
   }
   /* 사진 넘기는 효과 1*/
   #con04 .feed02 li:nth-of-type(1) {
@@ -1044,8 +1048,8 @@ header .menu_open {
     margin: 0px auto;
   }
   #con05 .map_img {
-    width: 95%;
-    height: 300px;
+    width: 100%;
+    height: 100%;
     margin: 0px auto;
   }
   #con05 .map_detail .map_detailtop {
