@@ -282,8 +282,9 @@ header .menu_open {
   }
   #con02 .box01_txt p:nth-of-type(4) {
     position: absolute;
-    top: 180%;
-    left: 200%;
+    top: 222%;
+    left: 350%;
+    transform: translate(-350%, -222%);
     cursor: pointer;
   }
   /* 강사1 소개 */
@@ -312,8 +313,9 @@ header .menu_open {
   }
   #con02 .box02_txt p:nth-of-type(4) {
     position: absolute;
-    top: 130%;
-    left: 125%;
+    top: 165%;
+    left: 175%;
+    transform: translate(-175%, -165%);
     cursor: pointer;
   }
   /* 강사2 소개 */
@@ -342,8 +344,9 @@ header .menu_open {
   }
   #con02 .box03_txt p:nth-of-type(4) {
     position: absolute;
-    top: 70%;
-    left: 170%;
+    top: 90%;
+    left: 295%;
+    transform: translate(-295%, -90%);
     cursor: pointer;
   }
   /* 강사3 소개 */
@@ -372,8 +375,9 @@ header .menu_open {
   }
   #con02 .box04_txt p:nth-of-type(4) {
     position: absolute;
-    top: 180%;
+    top: 220%;
     left: 10%;
+    transform: translate(-10%, -220%);
     cursor: pointer;
   }
   /* 카드 열림 */
@@ -662,8 +666,9 @@ header .menu_open {
     height: 200px;
     /* z-index: -1; */
     position: absolute;
-    top: 10%;
-    left: 25%;
+    top: 13%;
+    left: 48%;
+    transform: translate(-48%, -13%);
   }
   /* 숫자 깜빡임 */
   .works_box .one,
