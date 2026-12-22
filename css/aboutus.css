@@ -252,7 +252,7 @@ header .menu_open {
     margin-bottom: 50px;
   }
   #con02 .card01 li img {
-    width: 200px;
+    width: 90%;
     height: 250px;
   }
   /* 원장 소개 */
@@ -261,8 +261,9 @@ header .menu_open {
 
     color: #b3b38e;
     position: absolute;
-    top: 15px;
-    left: 20px;
+    top: 10%;
+    left: 10%;
+    transform: translate(-10%, -10%);
   }
 
   #con02 .box01_txt p:nth-of-type(2) {
@@ -275,14 +276,14 @@ header .menu_open {
   }
   #con02 .box01_txt p:nth-of-type(3) {
     position: absolute;
-    top: 100px;
-    left: 45px;
+    top: 100%;
+    left: 80%;
     font-size: 14px;
   }
   #con02 .box01_txt p:nth-of-type(4) {
     position: absolute;
-    top: 178px;
-    left: 132px;
+    top: 180%;
+    left: 200%;
     cursor: pointer;
   }
   /* 강사1 소개 */
@@ -290,8 +291,9 @@ header .menu_open {
     font-size: 12px;
     color: #878267;
     position: absolute;
-    top: 15px;
-    left: 20px;
+    top: 10%;
+    left: 10%;
+    transform: translate(-10%, -10%);
   }
 
   #con02 .box02_txt p:nth-of-type(2) {
@@ -304,14 +306,14 @@ header .menu_open {
   }
   #con02 .box02_txt p:nth-of-type(3) {
     position: absolute;
-    top: 100px;
-    left: 85px;
+    top: 100%;
+    left: 80%;
     font-size: 12px;
   }
   #con02 .box02_txt p:nth-of-type(4) {
     position: absolute;
-    top: 130px;
-    left: 132px;
+    top: 130%;
+    left: 125%;
     cursor: pointer;
   }
   /* 강사2 소개 */
@@ -319,8 +321,9 @@ header .menu_open {
     font-size: 12px;
     color: #f6ead4;
     position: absolute;
-    top: 20px;
-    left: 20px;
+    top: 10%;
+    left: 10%;
+    transform: translate(-10%, -10%);
   }
 
   #con02 .box03_txt p:nth-of-type(2) {
@@ -333,14 +336,14 @@ header .menu_open {
   }
   #con02 .box03_txt p:nth-of-type(3) {
     position: absolute;
-    top: 100px;
-    left: 40px;
+    top: 100%;
+    left: 60%;
     font-size: 12px;
   }
   #con02 .box03_txt p:nth-of-type(4) {
     position: absolute;
-    top: 65px;
-    left: 120px;
+    top: 70%;
+    left: 170%;
     cursor: pointer;
   }
   /* 강사3 소개 */
@@ -348,8 +351,9 @@ header .menu_open {
     font-size: 12px;
     color: #ffffff;
     position: absolute;
-    top: 20px;
-    left: 20px;
+    top: 10%;
+    left: 10%;
+    transform: translate(-10%, -10%);
   }
 
   #con02 .box04_txt p:nth-of-type(2) {
@@ -362,14 +366,14 @@ header .menu_open {
   }
   #con02 .box04_txt p:nth-of-type(3) {
     position: absolute;
-    top: 100px;
-    left: 120px;
+    top: 100%;
+    left: 80%;
     font-size: 12px;
   }
   #con02 .box04_txt p:nth-of-type(4) {
     position: absolute;
-    top: 175px;
-    left: 2px;
+    top: 180%;
+    left: 10%;
     cursor: pointer;
   }
   /* 카드 열림 */
@@ -653,13 +657,13 @@ header .menu_open {
     position: relative;
   }
   #con03 .border_back {
-    border: 1px solid black;
-    width: 235px;
+    border: 1.8px solid #4a3f33;
+    width: 50%;
     height: 200px;
     /* z-index: -1; */
     position: absolute;
-    top: 300px;
-    left: 122px;
+    top: 10%;
+    left: 25%;
   }
   /* 숫자 깜빡임 */
   .works_box .one,
