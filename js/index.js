@@ -1,4 +1,20 @@
 $(function () {
+  // header 미디어쿼리
+  // headerfooter start
+  // 메뉴 열기
+  $(".menu_bar").on("click", function () {
+    $(".menu_open").addClass("on");
+    $(".menu_bar").hide();
+    $(".menu_openbar").show();
+  });
+
+  // 메뉴 닫기
+  $(".menu_openbar").on("click", function () {
+    $(".menu_open").removeClass("on");
+    $(".menu_openbar").hide();
+    $(".menu_bar").show();
+  });
+  //  headerfooter end
   // 비주얼 setInterval
   let i = 0;
   setInterval(function () {
@@ -226,20 +242,4 @@ $(function () {
       $("#con05 .map_detail").removeClass("up");
     }
   });
-  // header 미디어쿼리
-  // headerfooter start
-  // 메뉴 열기
-  $(".menu_bar").on("click", function () {
-    $(".menu_open").addClass("on");
-    $(".menu_bar").hide();
-    $(".menu_openbar").show();
-  });
-
-  // 메뉴 닫기
-  $(".menu_openbar").on("click", function () {
-    $(".menu_open").removeClass("on");
-    $(".menu_openbar").hide();
-    $(".menu_bar").show();
-  });
-  //  headerfooter end
 });

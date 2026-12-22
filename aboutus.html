@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width= , initial-scale=1.0" />
+    <title>어바이브 잉글리시 | 학원소개</title>
+    <!-- 제이쿼리 / css -->
+    <link rel="stylesheet" href="css/aboutus.css" />
+    <script src="js/jquery-4.0.0.min.js"></script>
+
+    <script src="js/aboutus.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+    <!-- 폰트어썸 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- 폰트 -->
+    <!--DM Serif Display-->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>
+        <a href="index.html"> <img src="img/logo.png" alt="로고" /></a>
+      </h1>
+      <ul class="menu">
+        <li>
+          <a href="notice.html">
+            <span class="kr">공지사항</span>
+            <span class="eng">NOTICE</span>
+          </a>
+        </li>
+        <li>
+          <a href="aboutus.html">
+            <span class="kr">학원소개</span>
+            <span class="eng">ABOUT US</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <span class="kr">수업안내</span>
+            <span class="eng">COURSES</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <span class="kr">운영정보</span>
+            <span class="eng">CONTACT</span>
+          </a>
+        </li>
+      </ul>
+
+      <ul>
+        <li>
+          <a href="https://blog.naver.com/avibeenglish">
+            <img src="img/아이콘/blog.png" alt="블로그" />
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/avibeenglish/">
+            <img src="img/아이콘/instargram.png" alt="인스타" />
+          </a>
+        </li>
+        <li>
+          <a href="https://pf.kakao.com/_WWmwX">
+            <img src="img/아이콘/kakaotalk.png" alt="카톡" />
+          </a>
+        </li>
+      </ul>
+
+      <!-- header미디어쿼리 -->
+      <div class="menu_bar">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <div class="menu_open">
+        <ul>
+          <li>
+            <a href="notice.html">NOTICE</a>
+          </li>
+          <li>
+            <a href="aboutus.html">ABOUT US</a>
+          </li>
+          <li>
+            <a href="#">COURSES</a>
+          </li>
+          <li>
+            <a href="#">CONTACT</a>
+          </li>
+        </ul>
+      </div>
+      <div class="menu_openbar">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </div>
+      <!-- header미디어쿼리 -->
+    </header>
+    <div id="visual">
+      <img src="img/subvisual.png" alt="비주얼" />
+    </div>
+    <!-- con01 -->
+    <div id="con01">
+      <div class="con01_top">
+        <p>
+          학원이 아닌 카페 같은 공간에서,<br />
+          편하게 시작하는 1:1 영어회화
+        </p>
+        <h2>어바이브 공간 둘러보기</h2>
+      </div>
+      <div class="ring">
+        <div class="ring-item">
+          <img src="img/07_02_창가테이블_저녁.jpg" alt="상담실" />
+        </div>
+        <div class="ring-item"><img src="img/인스타5.jpg" alt="휴게" /></div>
+        <div class="ring-item">
+          <img src="img/08_02_개별책상공간.jpg" alt="강의실2" />
+        </div>
+        <div class="ring-item">
+          <img src="img/05_01_창가강의실_주간.jpeg" alt="강의실1" />
+        </div>
+      </div>
+
+      <div class="con01_bottom">
+        <p>
+          화이트 톤의 깔끔한 공간, 햇살 가득한 창가에서 <br />처음 시작하는 분도
+          부담 없이 편안하게 1:1 수업을 만나보세요.<br />
+          어바이브 잉글리시는 영어와 가까워지는 시간을 함께 만들어 가요.
+        </p>
+      </div>
+    </div>
+    <!-- con02 -->
+    <div id="con02">
+      <div class="con02_top">
+        <h2>Meet Our Instructors</h2>
+        <p>강사진 소개</p>
+      </div>
+      <div class="card_wrap">
+        <ul class="card01">
+          <li>
+            <img src="img/about us/box01.png" alt="박스" />
+            <div class="box01_txt">
+              <p>원장</p>
+              <p>KIM<br />JIAN</p>
+              <p>Jane</p>
+              <p class="more">more</p>
+            </div>
+          </li>
+          <li>
+            <img src="img/about us/box02.png" alt="박스" />
+            <div class="box02_txt">
+              <p>강사</p>
+              <p>CHOI<br />JU HEE</p>
+              <p>Claire</p>
+              <p class="more">more</p>
+            </div>
+          </li>
+          <li>
+            <img src="img/about us/box03.png" alt="박스" />
+            <div class="box03_txt">
+              <p>강사</p>
+              <p>SON<br />GUN</p>
+              <p>Hunter</p>
+              <p class="more">more</p>
+            </div>
+          </li>
+          <li>
+            <img src="img/about us/box04.png" alt="박스" />
+            <div class="box04_txt">
+              <p>강사</p>
+              <p>KIM<br />HYE SOO</p>
+              <p>Elly</p>
+              <p class="more">more</p>
+            </div>
+          </li>
+        </ul>
+        <ul class="card02">
+          <li>
+            <div class="name">
+              <h3>원장 ｜</h3>
+              <p>김지안</p>
+            </div>
+            <div class="bio">
+              <div class="bio_left">
+                <h4>학력 ｜ Education</h4>
+                <p>
+                  Royal Holloway, University of London<br />
+                  BSc Business Management (경영학 학사)
+                </p>
+                <h4>강의 경력 ｜ TEACHING EXPERIENCE</h4>
+                <p>現 어바이브잉글리시어학원 원장</p>
+                <p>前 YBM 강남센터 강의</p>
+                <p>前 YBM 신촌센터 강의</p>
+                <p>前 YBM 영등포센터 강의</p>
+                <p>前 YBM 실시간 온라인 강의</p>
+                <p>前 YBM TOEIC Speaking 자체 제작 자료 수업</p>
+                <p>前 YBM OPIc 자체 제작 교재 수업</p>
+                <p>前 YBM 초·중·고급 영어회화 자체 제작 자료 수업</p>
+                <p>前 랩스어학원 불당점 강의</p>
+                <p>前 톡톡어학원 홍대점 강의</p>
+              </div>
+              <div class="bio_right">
+                <h4>자격증 ｜ QUALIFICATIONS</h4>
+                <p>TESOL Certificate 보유</p>
+                <p>ITT 비즈니스 통번역 자격증 1급 보유</p>
+                <h4>통번역 경력 ｜ INTERPRETATION & TRANSLATION</h4>
+                <p>한국·카자흐스탄 검사 교류 협력 프로그램 세미나 수행 통역</p>
+                <p>한국·유럽 식품의약품안전처 천연물 의약품 프로그램</p>
+                <p>오찬 회의 통역 및 세미나 수행 통역, 질의응답지 번역</p>
+                <p>
+                  동남아 지역 수출 대상국 조찬 회의 통역 및 세미나 수행 통역
+                </p>
+              </div>
+              <i class="fa-solid fa-chevron-left"></i>
+            </div>
+          </li>
+          <li>
+            <div class="name">
+              <h3>강사 ｜</h3>
+              <p>최주희</p>
+            </div>
+            <div class="bio">
+              <div class="bio_left">
+                <h4>학력 ｜ Education</h4>
+                <p>Villa Maria College (뉴질랜드 사립 고등학교) 졸업</p>
+                <p>
+                  University of Canterbury 입학 <br />영어영문학 학사 학위 취득
+                </p>
+                <h4>교육 및 강의 경력 ｜ TEACHING EXPERIENCE</h4>
+                <p>
+                  Rangiora High School & Kindergarten 뉴질랜드 크라이스트처치
+                  유치원 보조교사
+                </p>
+                <p>마포구 초*학원 영어회화 강사</p>
+                <p>윤선생 영어 강사</p>
+              </div>
+
+              <div class="bio_right">
+                <h4>
+                  글로벌 비즈니스 실무 경력 <br />｜ GLOBAL BUSINESS EXPERIENCE
+                </h4>
+                <p>Finnair (핀란드 항공사) 카고 수출팀 근무</p>
+                <p>삼화제지 해외수출영업팀</p>
+                <p>
+                  글로벌 바이어 커뮤니케이션, 무역·외환·은행 실무 전담, 해외
+                  거래처 관리 및 수출 업무 수행
+                </p>
+                <p>삼성전자 해외 수출 제품 리플릿 및 세일즈 가이드 다수 제작</p>
+                <h4>
+                  해외 교육 및 국제 프로그램 경험 <br />| INTERNATIONAL
+                  EDUCATION EXPERIENCE
+                </h4>
+                <p>국비장학생 인턴</p>
+                <p>캐나다 밴쿠버 소재 국제어학원 프로그램 기획팀 근무</p>
+                <p>비영어권 국가 학생 대상 프로그램 설명 및 캠퍼스 투어 진행</p>
+                <p>해외 클라이언트 상담 및 국제 교육 프로그램 운영 실무</p>
+              </div>
+              <i class="fa-solid fa-angle-up"></i>
+            </div>
+          </li>
+          <li>
+            <div class="name">
+              <h3>강사 ｜</h3>
+              <p>손 건</p>
+            </div>
+            <div class="bio">
+              <div class="bio_left">
+                <h4>학력 ｜ Education</h4>
+                <p>연세대학교 경영학과</p>
+                <p>International Baccalaureate (IB)</p>
+                <p>Diploma Programme</p>
+                <h4>교육 및 강의 경력 ｜ TEACHING EXPERIENCE</h4>
+                <p>TOEFL Reading, Writing, Speaking, Listening 강의</p>
+                <p>IB Business Management IA 및 EE 지도</p>
+
+                <h4>자격증 ｜ QUALIFICATIONS</h4>
+                <p>TOEFL iBT 116/120</p>
+                <p>IB Diploma 41/45</p>
+              </div>
+
+              <i class="fa-solid fa-angle-down"></i>
+            </div>
+          </li>
+          <li>
+            <div class="name">
+              <h3>강사 ｜</h3>
+              <p>김혜수</p>
+            </div>
+            <div class="bio">
+              <div class="bio_left">
+                <h4>학력 ｜ Education</h4>
+                <p>중앙대학교 Economics</p>
+
+                <h4>교육 및 강의 경력 ｜ TEACHING EXPERIENCE</h4>
+                <p>스파르타 학원 편입 영어, 문법, 독해 강의</p>
+                <p>파토스 학원 영어 독해 및 내신 강의</p>
+
+                <h4>자격증 ｜ QUALIFICATIONS</h4>
+                <p>무역 영어 2급</p>
+                <p>CAE (Certificate in Avdvanced English)</p>
+              </div>
+
+              <i class="fa-solid fa-angle-right"></i>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="con03">
+      <!-- how it works  -->
+      <div class="howitworks">
+        <div class="works_txt">
+          <h5>HOW IT WORKS</h5>
+          <p>수업은 이렇게 진행돼요</p>
+        </div>
+        <div class="border_back"></div>
+        <ul class="works_box">
+          <li>
+            <p class="one">1</p>
+            <p>레벨 테스트</p>
+            <p>
+              현재 영어 실력과 취약점을 파악하여 적절한 학습 방향을 설정합니다
+            </p>
+          </li>
+
+          <li>
+            <p class="two">2</p>
+            <p>맞춤 커리큘럼 설계</p>
+            <p>학습 목적과 목표에 따라 개인별 맞춤 커리큘럼을 설계합니다</p>
+          </li>
+          <li>
+            <p class="three">3</p>
+            <p>1:1 맞춤 수업</p>
+            <p>개인의 수준과 학습 속도에 맞춰 체계적인 1:1 수업을 진행합니다</p>
+          </li>
+          <li>
+            <p class="four">4</p>
+            <p>피드백 및<br />학습 관리</p>
+            <p>
+              학습 성취도를 점검하고 지속적인 피드백을 통해 수업 방향을
+              조정합니다.
+            </p>
+          </li>
+        </ul>
+      </div>
+      <!-- 1:1수업 -->
+      <div class="onebyone">
+        <div class="avibe_txt">
+          <h5>Avibe 1:1 영어수업</h5>
+        </div>
+        <ul class="avibe_11">
+          <li>
+            <h6>일상회화가 목표인 분</h6>
+            <p>
+              기초 영어부터 자연스러운 프리토킹까지,<br />
+              실생활에서 자신 있게 <br />
+              영어를 사용하고 싶은 분
+            </p>
+          </li>
+          <li>
+            <h6>비즈니스 영어가 필요한 분</h6>
+            <p>
+              영어 면접, 이메일, 회의, 프레젠테이션 등<br />
+              실무에 필요한 영어 역량을 향상시키고 싶 은 분
+            </p>
+          </li>
+          <li>
+            <h6>자격증 취득이 목표인 분</h6>
+            <p>
+              TOEIC, TOEIC Speaking, OPIc,<br />
+              TOEFL, IELTS 등 목표 점수에 맞춰<br />
+              효율적으로 학습하고 싶은 분
+            </p>
+          </li>
+        </ul>
+      </div>
+      <!-- faq -->
+      <div class="faq_wrap">
+        <div class="faq_txt">
+          <h5>FAQ</h5>
+          <p>자주 묻는 질문</p>
+        </div>
+        <ul class="FAQ">
+          <li>
+            <div class="Q">
+              <p>상담은 무료인가요?</p>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="A">
+              <p>
+                네. 수강 상담은 무료이며, 학습 목적과 목표에 따라 적합한 수업
+                과정 및 수강 프로그램을 안내해 드립니다.
+              </p>
+              <i class="fa-regular fa-circle-xmark"></i>
+            </div>
+          </li>
+          <li>
+            <div class="Q">
+              <p>영어를 전혀 못해도 수강할 수 있나요?</p>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="A">
+              <p>
+                네. 개인의 수준에 맞춰 수업이 진행되므로 초보자도 부담 없이
+                시작하실 수 있습니다.
+              </p>
+              <i class="fa-regular fa-circle-xmark"></i>
+            </div>
+          </li>
+          <li>
+            <div class="Q">
+              <p>모든 수업은 1:1로 진행되나요?</p>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="A">
+              <p>
+                네. 어바이브 잉글리시는 성인 1:1 전문 영어학원으로, 개인별 학습
+                목적과 수준에 맞춘 수업을 제공합니다.
+              </p>
+              <i class="fa-regular fa-circle-xmark"></i>
+            </div>
+          </li>
+          <li>
+            <div class="Q">
+              <p>레벨 테스트는 언제 진행하나요?</p>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="A">
+              <p>
+                수강 등록 후 첫 수업 시 레벨 테스트를 진행하며, 이를 바탕으로
+                개인별 학습 방향을 설정합니다.
+              </p>
+              <i class="fa-regular fa-circle-xmark"></i>
+            </div>
+          </li>
+          <li>
+            <div class="Q">
+              <p>체험 수업이 가능한가요?</p>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="A">
+              <p>
+                연말·연초 이벤트 기간 동안 30분 무료 체험 수업이 가능합니다.
+              </p>
+              <i class="fa-regular fa-circle-xmark"></i>
+            </div>
+          </li>
+          <li>
+            <div class="Q">
+              <p>수업 일정 변경이 가능한가요?</p>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="A">
+              <p>
+                수업 일정은 수업 하루 전까지 변경 시 차감 없이 조율 가능하며,
+                당일 변경 또는 취소 시에는 해당 수업이 차감됩니다.
+              </p>
+              <i class="fa-regular fa-circle-xmark"></i>
+            </div>
+          </li>
+          <li>
+            <div class="Q">
+              <p>주차가 가능한가요?</p>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="A">
+              <p>네. 건물 내 무료 주차가 가능합니다.</p>
+              <i class="fa-regular fa-circle-xmark"></i>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <!-- 네이버 예약 -->
+      <div class="naver_btn">
+        <div class="naver_go">
+          <a
+            href="https://map.naver.com/p/entry/place/2035577198?placePath=%2Fticket%3Fentry%3Dpll%26fromNxList%3Dtrue%26from%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031534%26locale%3Dko%26svcName%3Dmap_pcv5&placeSearchOption=entry%3Dpll%26fromNxList%3Dtrue&searchType=place&c=15.00,0,0,0,dh"
+          >
+            <p>네이버 상담 예약하기</p>
+          </a>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <h5>
+        <a href="index.html"> <img src="img/logo_crop.gif" alt="로고" /></a>
+      </h5>
+      <ul>
+        <li>
+          <a href="https://blog.naver.com/avibeenglish">
+            <img src="img/아이콘/footer_blog.png" />
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/avibeenglish/">
+            <img src="img/아이콘/footer_insta.png" />
+          </a>
+        </li>
+        <li>
+          <a href="https://pf.kakao.com/_WWmwX">
+            <img src="img/아이콘/footer_kakao.png" />
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://map.naver.com/p/entry/place/2035577198?placePath=%2Fticket%3Fentry%3Dpll%26fromNxList%3Dtrue%26from%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031534%26locale%3Dko%26svcName%3Dmap_pcv5&placeSearchOption=entry%3Dpll%26fromNxList%3Dtrue&searchType=place&c=15.00,0,0,0,dh"
+          >
+            <img src="img/아이콘/footer_link.png" />
+          </a>
+        </li>
+      </ul>
+      <p>
+        <span>대표</span> 김지안 ｜ <span>이메일</span> avibeenglish@naver.com
+        ｜<span>학원등록번호</span> 제6896호
+      </p>
+      <p>경기 고양시 덕양구 꽃마을로 4, 향동 퍼스트타워 611호</p>
+      <p><span>운영시간</span> 평일 11:00 - 21:00 (주말·공휴일 휴무)</p>
+      <p>
+        <span>문의 전화: 0507-1306-7060</span>
+      </p>
+      <p>ⓒ 2026 Avibe English. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
