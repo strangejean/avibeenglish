@@ -282,9 +282,9 @@ header .menu_open {
   }
   #con02 .box01_txt p:nth-of-type(4) {
     position: absolute;
-    top: 222%;
-    left: 350%;
-    transform: translate(-350%, -222%);
+    top: calc(100% + 78px);
+    left: 135px;
+    white-space: nowrap;
     cursor: pointer;
   }
   /* 강사1 소개 */
@@ -313,9 +313,9 @@ header .menu_open {
   }
   #con02 .box02_txt p:nth-of-type(4) {
     position: absolute;
-    top: 165%;
-    left: 175%;
-    transform: translate(-175%, -165%);
+    top: calc(100% + 30px);
+    left: 135px;
+    white-space: nowrap;
     cursor: pointer;
   }
   /* 강사2 소개 */
@@ -344,9 +344,9 @@ header .menu_open {
   }
   #con02 .box03_txt p:nth-of-type(4) {
     position: absolute;
-    top: 90%;
-    left: 295%;
-    transform: translate(-295%, -90%);
+    top: calc(100% - 28px);
+    left: 122px;
+    white-space: nowrap;
     cursor: pointer;
   }
   /* 강사3 소개 */
@@ -375,9 +375,9 @@ header .menu_open {
   }
   #con02 .box04_txt p:nth-of-type(4) {
     position: absolute;
-    top: 220%;
-    left: 10%;
-    transform: translate(-10%, -220%);
+    top: calc(100% + 78px);
+    left: 13px;
+    white-space: nowrap;
     cursor: pointer;
   }
   /* 카드 열림 */
@@ -662,13 +662,13 @@ header .menu_open {
   }
   #con03 .border_back {
     border: 1.8px solid #4a3f33;
-    width: 50%;
+    width: 48%;
     height: 200px;
     /* z-index: -1; */
     position: absolute;
     top: 13%;
-    left: 48%;
-    transform: translate(-48%, -13%);
+    left: 51%;
+    transform: translate(-51%, -13%);
   }
   /* 숫자 깜빡임 */
   .works_box .one,
@@ -827,7 +827,7 @@ header .menu_open {
     text-align: center;
   }
   #con03 .FAQ li {
-    width: 400px;
+    width: 80%;
     background-color: #f8f5ee;
     margin: 0px auto;
     color: #4a3f33;
@@ -856,13 +856,13 @@ header .menu_open {
   /* 답변 */
   #con03 .FAQ .A {
     display: none;
-    width: 400px;
+    width: 100%;
     height: 60px;
     margin-top: 40px;
     background-color: #f8f5ee;
     border-bottom-right-radius: 50px;
     border-bottom-left-radius: 50px;
-    padding: 10px 30px;
+    padding: 10px 20px;
   }
   #con03 .FAQ .A p {
     font-size: 15px;
@@ -1305,29 +1305,29 @@ header .menu_open {
     position: relative;
   }
   #con02 .card02 li:nth-of-type(1) {
-    width: 650px;
-    height: 376px;
+    width: 51%;
+    height: 280px;
     background-color: #fffbf2;
     border-radius: 48px;
     color: #b4b48f;
     position: absolute;
     top: 0px;
-    left: 48%;
-    transform: translate(-48%, -0%);
+    left: 41%;
+    transform: translate(-41%, -0%);
     /* display: none; */
-    /* opacity: 50%; */
+    opacity: 50%;
   }
   #con02 .card02 li:nth-of-type(1) .name {
     display: flex;
     align-items: center;
-    font-size: 18px;
-    margin: 20px 20px;
+    font-size: 15px;
+    margin: 10px 20px;
     font-weight: bold;
   }
 
   #con02 .card02 li:nth-of-type(1) .bio {
-    font-size: 12px;
-    margin: 20px 20px;
+    font-size: 10px;
+    margin: 0px 10px;
   }
   /* 원장 제이쿼리 */
   #con02 .card02 li:nth-of-type(1) i {
@@ -1352,28 +1352,28 @@ header .menu_open {
 
   /* 강사01 펼침 */
   #con02 .card02 li:nth-of-type(2) {
-    width: 650px;
-    height: 376px;
+    width: 51%;
+    height: 280px;
     background-color: #dcd7c5;
     border-radius: 48px;
     color: #878267;
     position: absolute;
     top: 0px;
-    left: 48%;
-    transform: translate(-48%, -0%);
+    left: 40%;
+    transform: translate(-40%, -0%);
     /* opacity: 60%; */
   }
   #con02 .card02 li:nth-of-type(2) .name {
     display: flex;
     align-items: center;
-    font-size: 18px;
-    margin: 20px 20px;
+    font-size: 15px;
+    margin: 10px 20px;
     font-weight: bold;
   }
 
   #con02 .card02 li:nth-of-type(2) .bio {
-    font-size: 12px;
-    margin: 20px 20px;
+    font-size: 10px;
+    margin: 0px 10px;
   }
   /* 강사01 제이쿼리 */
   #con02 .card02 li:nth-of-type(2) i {
@@ -1394,30 +1394,30 @@ header .menu_open {
 
     visibility: visible;
   }
-  /* 강사03 펼침 */
+  /* 강사02 펼침 */
   #con02 .card02 li:nth-of-type(3) {
-    width: 650px;
-    height: 376px;
+    width: 51%;
+    height: 280px;
     background-color: #878267;
     border-radius: 48px;
     color: #dcd7c5;
     position: absolute;
-    top: 88.5%;
-    left: 48%;
-    transform: translate(-48%, -88.5%);
+    top: 92.3%;
+    left: 42%;
+    transform: translate(-42%, -92.3%);
     /* opacity: 60%; */
   }
   #con02 .card02 li:nth-of-type(3) .name {
     display: flex;
     align-items: center;
-    font-size: 18px;
-    margin: 20px 20px;
+    font-size: 15px;
+    margin: 10px 20px;
     font-weight: bold;
   }
 
   #con02 .card02 li:nth-of-type(3) .bio {
-    font-size: 14px;
-    margin: 20px 20px;
+    font-size: 12px;
+    margin: 0px 10px;
   }
   #con02 .card02 li:nth-of-type(3) .bio h4:nth-of-type(3) {
     margin-top: 20px;
@@ -1443,28 +1443,28 @@ header .menu_open {
   }
   /* 강사04 펼침 */
   #con02 .card02 li:nth-of-type(4) {
-    width: 650px;
-    height: 376px;
+    width: 51%;
+    height: 280px;
     background-color: #c1c394;
     border-radius: 48px;
     color: #ffffff;
     position: absolute;
-    top: 88.5%;
-    left: 48%;
-    transform: translate(-48%, -88.5%);
+    top: 92.3%;
+    left: 40.5%;
+    transform: translate(-40.5%, -92.3%);
     /* opacity: 60%; */
   }
   #con02 .card02 li:nth-of-type(4) .name {
     display: flex;
     align-items: center;
-    font-size: 18px;
-    margin: 20px 20px;
+    font-size: 15px;
+    margin: 10px 20px;
     font-weight: bold;
   }
 
   #con02 .card02 li:nth-of-type(4) .bio {
-    font-size: 16px;
-    margin: 20px 20px;
+    font-size: 15px;
+    margin: 10px 20px;
   }
   #con02 .card02 li:nth-of-type(4) .bio h4:nth-of-type(3) {
     margin-top: 20px;
@@ -1654,196 +1654,7 @@ header .menu_open {
   #con02 .card02 h4:nth-of-type(2) {
     margin-top: 20px;
   }
-  /* 원장 펼침 */
-  #con02 .card_wrap {
-    position: relative;
-  }
-  #con02 .card02 li:nth-of-type(1) {
-    width: 60%;
-    height: 280px;
-    background-color: #fffbf2;
-    border-radius: 40px;
-    color: #b4b48f;
-    position: absolute;
-    top: 0px;
-    left: 44.5%;
-    transform: translate(-44.5%, -0%);
-    /* display: none; */
-    /* opacity: 50%; */
-  }
-  #con02 .card02 li:nth-of-type(1) .name {
-    display: flex;
-    align-items: center;
-    font-size: 12px;
-    margin: 10px 15px;
-    font-weight: bold;
-  }
 
-  #con02 .card02 li:nth-of-type(1) .bio {
-    font-size: 10px;
-    margin: 0px 10px;
-  }
-  /* 원장 제이쿼리 */
-  #con02 .card02 li:nth-of-type(1) i {
-    position: absolute;
-    bottom: 10%;
-    right: 8%;
-    font-size: 15px;
-    cursor: pointer;
-  }
-
-  #con02 .card02 li:nth-of-type(1) {
-    clip-path: inset(0 100% 0 0);
-    transition: all 1s ease;
-    visibility: hidden;
-  }
-
-  #con02 .card02 li:nth-of-type(1).on {
-    clip-path: inset(0 0 0 0);
-
-    visibility: visible;
-  }
-  /* 강사01 펼침 */
-  #con02 .card02 li:nth-of-type(2) {
-    width: 60%;
-
-    height: 280px;
-    background-color: #dcd7c5;
-    border-radius: 40px;
-    color: #878267;
-    position: absolute;
-    top: 0px;
-    left: 44.5%;
-    transform: translate(-44.5%, -0%);
-    /* opacity: 60%; */
-  }
-  #con02 .card02 li:nth-of-type(2) .name {
-    display: flex;
-    align-items: center;
-    font-size: 12px;
-    margin: 10px 15px;
-    font-weight: bold;
-  }
-
-  #con02 .card02 li:nth-of-type(2) .bio {
-    font-size: 10px;
-    margin: 0px 10px;
-  }
-  /* 강사01 제이쿼리 */
-  #con02 .card02 li:nth-of-type(2) i {
-    position: absolute;
-    top: 5%;
-    right: 5%;
-    font-size: 15px;
-    cursor: pointer;
-  }
-  #con02 .card02 li:nth-of-type(2) {
-    clip-path: inset(0 0 100% 0);
-    transition: all 1s ease;
-    visibility: hidden;
-  }
-
-  #con02 .card02 li:nth-of-type(2).on {
-    clip-path: inset(0 0 0 0);
-
-    visibility: visible;
-  }
-  /* 강사03 펼침 */
-  #con02 .card02 li:nth-of-type(3) {
-    width: 60%;
-
-    height: 280px;
-    background-color: #878267;
-    border-radius: 45px;
-    color: #dcd7c5;
-    position: absolute;
-    top: 92.5%;
-    left: 45%;
-    transform: translate(-45%, -92.5%);
-    /* opacity: 60%; */
-  }
-  #con02 .card02 li:nth-of-type(3) .name {
-    display: flex;
-    align-items: center;
-    font-size: 14px;
-    margin: 15px 20px;
-    font-weight: bold;
-  }
-
-  #con02 .card02 li:nth-of-type(3) .bio {
-    font-size: 12px;
-    margin: 5px 20px;
-  }
-  #con02 .card02 li:nth-of-type(3) .bio h4:nth-of-type(3) {
-    margin-top: 15px;
-  }
-  /* 강사02 제이쿼리 */
-  #con02 .card02 li:nth-of-type(3) i {
-    position: absolute;
-    top: 5%;
-    right: 5%;
-    font-size: 20px;
-    cursor: pointer;
-  }
-  #con02 .card02 li:nth-of-type(3) {
-    clip-path: inset(100% 0 0 0);
-    transition: all 1s ease;
-    visibility: hidden;
-  }
-
-  #con02 .card02 li:nth-of-type(3).on {
-    clip-path: inset(0 0 0 0);
-
-    visibility: visible;
-  }
-  /* 강사03 펼침 */
-  #con02 .card02 li:nth-of-type(4) {
-    width: 60%;
-
-    height: 280px;
-    background-color: #c1c394;
-    border-radius: 48px;
-    color: #ffffff;
-    position: absolute;
-    top: 92.5%;
-    left: 44.5%;
-    transform: translate(-44.5%, -92.5%);
-    /* opacity: 60% */
-  }
-  #con02 .card02 li:nth-of-type(4) .name {
-    display: flex;
-    align-items: center;
-    font-size: 14px;
-    margin: 15px 20px;
-    font-weight: bold;
-  }
-
-  #con02 .card02 li:nth-of-type(4) .bio {
-    font-size: 12px;
-    margin: 5px 20px;
-  }
-  #con02 .card02 li:nth-of-type(4) .bio h4:nth-of-type(3) {
-    margin-top: 15px;
-  }
-  /* 강사03 제이쿼리 */
-  #con02 .card02 li:nth-of-type(4) i {
-    position: absolute;
-    bottom: 20%;
-    right: 10%;
-    font-size: 20px;
-    cursor: pointer;
-  }
-  #con02 .card02 li:nth-of-type(4) {
-    clip-path: inset(0 0 0 100%);
-    transition: all 1s ease;
-    visibility: hidden;
-  }
-
-  #con02 .card02 li:nth-of-type(4).on {
-    clip-path: inset(0 0 0 0);
-
-    visibility: visible;
-  }
   /* con03 */
   #con03 {
     width: 100%;
@@ -1930,7 +1741,7 @@ header .menu_open {
     /* z-index: -1; */
     position: absolute;
     top: 300px;
-    left: 150px;
+    left: 250px;
   }
   /* 숫자 깜빡임 */
   .works_box .one,
@@ -2565,15 +2376,15 @@ header .menu_open {
     position: relative;
   }
   #con02 .card02 li:nth-of-type(1) {
-    width: 38%;
+    width: 36%;
     height: 376px;
     background-color: #fffbf2;
     border-radius: 48px;
     color: #b4b48f;
     position: absolute;
     top: 0px;
-    left: 48%;
-    transform: translate(-48%, -0%);
+    left: 46%;
+    transform: translate(-45%, -0%);
     /* display: none; */
     /* opacity: 50%; */
   }
@@ -2612,15 +2423,15 @@ header .menu_open {
 
   /* 강사01 펼침 */
   #con02 .card02 li:nth-of-type(2) {
-    width: 38%;
+    width: 36%;
     height: 376px;
     background-color: #dcd7c5;
     border-radius: 48px;
     color: #878267;
     position: absolute;
     top: 0px;
-    left: 48%;
-    transform: translate(-48%, -0%);
+    left: 46%;
+    transform: translate(-46%, -0%);
     /* opacity: 60%; */
   }
   #con02 .card02 li:nth-of-type(2) .name {
@@ -2654,17 +2465,17 @@ header .menu_open {
 
     visibility: visible;
   }
-  /* 강사03 펼침 */
+  /* 강사02 펼침 */
   #con02 .card02 li:nth-of-type(3) {
-    width: 38%;
+    width: 36%;
     height: 376px;
     background-color: #878267;
     border-radius: 48px;
     color: #dcd7c5;
     position: absolute;
-    top: 88.5%;
-    left: 48%;
-    transform: translate(-48%, -88.5%);
+    top: 88.8%;
+    left: 47%;
+    transform: translate(-47%, -88.8%);
     /* opacity: 60%; */
   }
   #con02 .card02 li:nth-of-type(3) .name {
@@ -2701,17 +2512,17 @@ header .menu_open {
 
     visibility: visible;
   }
-  /* 강사04 펼침 */
+  /* 강사03 펼침 */
   #con02 .card02 li:nth-of-type(4) {
-    width: 38%;
+    width: 36%;
     height: 376px;
     background-color: #c1c394;
     border-radius: 48px;
     color: #ffffff;
     position: absolute;
-    top: 88.5%;
-    left: 48%;
-    transform: translate(-48%, -88.5%);
+    top: 88.8%;
+    left: 47%;
+    transform: translate(-47%, -88.8%);
     /* opacity: 60%; */
   }
   #con02 .card02 li:nth-of-type(4) .name {
@@ -3121,5 +2932,67 @@ header .menu_open {
   footer p {
     margin-bottom: 5px;
     font-size: 13px;
+  }
+}
+@media (max-width: 768px) {
+  /* 글자 상자를 카드 이미지 크기와 똑같이 */
+  #con02 .box01_txt,
+  #con02 .box02_txt,
+  #con02 .box03_txt,
+  #con02 .box04_txt {
+    top: 0;
+    left: 0;
+    width: 90%;
+    height: 250px;
+    transform: none;
+    padding: 16px 14px;
+  }
+
+  /* 영어 이름 */
+  #con02 .box01_txt p:nth-of-type(3) {
+    top: 115px;
+    left: 69px;
+  }
+  #con02 .box02_txt p:nth-of-type(3) {
+    top: 115px;
+    left: 95px;
+  }
+  #con02 .box03_txt p:nth-of-type(3) {
+    top: 115px;
+    left: 57px;
+  }
+  #con02 .box04_txt p:nth-of-type(3) {
+    top: 115px;
+    left: 117px;
+  }
+
+  /* more: 글자의 가운데를 기준으로 배치 */
+  #con02 .box01_txt p:nth-of-type(4),
+  #con02 .box02_txt p:nth-of-type(4),
+  #con02 .box03_txt p:nth-of-type(4),
+  #con02 .box04_txt p:nth-of-type(4) {
+    transform: translate(-50%, -50%);
+  }
+  #con02 .box01_txt p:nth-of-type(4) {
+    left: 84%;
+    top: 80%;
+  }
+  #con02 .box02_txt p:nth-of-type(4) {
+    left: 82%;
+    top: 61%;
+  }
+  #con02 .box03_txt p:nth-of-type(4) {
+    left: 77%;
+    top: 38%;
+  }
+  #con02 .box04_txt p:nth-of-type(4) {
+    left: 17%;
+    top: 80%;
+  }
+}
+@media (max-width: 768px) {
+  #con02 .card_wrap {
+    max-width: 90%;
+    margin: 0 auto;
   }
 }

@@ -242,4 +242,16 @@ $(function () {
       $("#con05 .map_detail").removeClass("up");
     }
   });
+  function fitSections() {
+    const w = document.documentElement.clientWidth;
+    let base = 0; // 모바일은 그대로
+    if (window.matchMedia("(min-width: 1200px)").matches) base = 1920;
+    else if (window.matchMedia("(min-width: 769px)").matches) base = 1199;
+
+    document.querySelectorAll(".con03_inner, .con04_inner").forEach((el) => {
+      el.style.zoom = base ? Math.min(1, w / base) : "";
+    });
+  }
+  window.addEventListener("resize", fitSections);
+  fitSections();
 });

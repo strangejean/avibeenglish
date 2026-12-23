@@ -746,11 +746,12 @@ header .menu_open {
 
   #con04 .insta_box {
     background-color: #f3f3f3;
-    width: 80%;
+    width: 70%;
     border-radius: 25px;
     margin: 0px auto;
-    height: 100%;
-    margin-top: 80px;
+    height: 70%;
+    margin-top: 4vw;
+    margin-bottom: 10vw;
     overflow: hidden;
   }
   #con04 .insta_top {
@@ -1009,9 +1010,9 @@ header .menu_open {
   }
   #con04 .alarm02 {
     position: absolute;
-    top: 75%;
+    top: 55%;
     right: 5%;
-    transform: translate(-5%, -75%);
+    transform: translate(-5%, -55%);
   }
   /* 알람 스크롤 제이쿼리 */
   #con04 .alarm01 {
@@ -1610,23 +1611,24 @@ header .menu_open {
   #con03 .indoor img {
     width: 800px;
   }
+
   #con03 .elements img:nth-of-type(1) {
     position: absolute;
     top: 17%;
-    left: 47%;
-    width: 120px;
+    left: 45%;
+    width: 10%;
   }
   #con03 .elements img:nth-of-type(2) {
     position: absolute;
-    top: 65%;
+    top: 62%;
     left: 15%;
-    width: 150px;
+    width: 15%;
   }
   #con03 .elements img:nth-of-type(3) {
     position: absolute;
     top: 68%;
     right: 20%;
-    width: 180px;
+    width: 18%;
   }
   #con03 .con03_txt {
     position: absolute;
@@ -3320,5 +3322,47 @@ header .menu_open {
   footer p {
     margin-bottom: 5px;
     font-size: 13px;
+  }
+}
+@media (min-width: 769px) {
+  #con03 .con03_inner,
+  #con04 .con04_inner {
+    position: relative;
+    display: flow-root;
+    width: 1199px; /* 769~1199 구간 기준 */
+    margin: 0 auto;
+  }
+  #con04 {
+    height: auto;
+  }
+  #con04 .con04_inner {
+    height: 800px;
+  }
+}
+
+@media (min-width: 1200px) {
+  #con03 .con03_inner,
+  #con04 .con04_inner {
+    width: 1920px; /* PC 작업 화면 너비 */
+  }
+}
+
+@media (max-width: 768px) {
+  #con05 {
+    height: auto !important;
+    display: flow-root;
+    padding-bottom: 100px;
+  }
+  #con05 .map,
+  #con05 .map_img,
+  #con05 .map_detail {
+    position: static !important;
+    float: none !important;
+    height: auto !important;
+  }
+  footer {
+    position: static !important;
+    margin-top: 0 !important;
+    clear: both;
   }
 }

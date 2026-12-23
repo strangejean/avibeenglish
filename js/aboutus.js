@@ -113,4 +113,21 @@ $(function () {
     li.find(".A i").hide();
     li.find(".Q i").show();
   });
+  // 화면 고정
+  function fitPage() {
+    const w = document.documentElement.clientWidth;
+    let base = 0; // 모바일은 그대로
+    if (window.matchMedia("(min-width: 1200px)").matches) base = 1920;
+    else if (window.matchMedia("(min-width: 769px)").matches) base = 1199;
+
+    const shrink = base && w < base;
+    document
+      .querySelectorAll("header, #visual, #con01, #con02, #con03")
+      .forEach((el) => {
+        el.style.width = shrink ? base + "px" : "";
+        el.style.zoom = shrink ? w / base : "";
+      });
+  }
+  window.addEventListener("resize", fitPage);
+  fitPage();
 });

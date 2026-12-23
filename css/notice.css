@@ -523,7 +523,8 @@ header .menu_open {
   #con01 .con01_txt02 {
     color: #2f3320;
     margin-left: 40%;
-    font-size: 20px;
+    font-size: 18px;
+    text-align: right;
     letter-spacing: -2px;
   }
   #con01 .con01_txt02 .txt01_line {
@@ -533,7 +534,7 @@ header .menu_open {
     border-top: 2px solid #2f3320;
     text-align: right;
     display: inline-block;
-    margin: 50px 0px 0px 100px;
+    margin: 5vw 5vw 0px 0px;
     overflow: hidden;
   }
   #con01 .con01_txt02 p {
@@ -594,7 +595,7 @@ header .menu_open {
     justify-content: center;
   }
   #con01 p {
-    padding: 0px 100px;
+    padding: 0px 5vw;
   }
   #con02 p:first-child {
     color: white;
@@ -617,7 +618,7 @@ header .menu_open {
   #con03 {
     width: 100%;
     background-color: #fcfbf8;
-    padding: 0px 350px;
+    padding: 0px 5vw;
   }
   #con03 h2 {
     text-align: right;
@@ -634,12 +635,12 @@ header .menu_open {
     width: 50%;
     height: 10px;
     border-top: 2px solid #7c7f67;
-    margin: 100px 50px 120px 0px;
+    margin: 10vw 5vw 12vw 0vw;
   }
 
   #con03 .profile {
     text-align: center;
-    margin: 50px 0px;
+    margin: 5vw 0px;
   }
   #con03 .profile img {
     width: 100px;
@@ -669,7 +670,7 @@ header .menu_open {
   .line03,
   .line04,
   .line05 {
-    width: 120%;
+    width: 80vw;
     height: 10px;
     border-top: 2px solid #7c7f67;
     margin: 0px auto;

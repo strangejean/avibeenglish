@@ -1,0 +1,312 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  word-break: keep-all;
+}
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* 폰트 */
+
+header .menu_open {
+  font-family: "DM Serif Display", serif;
+  font-weight: lighter;
+}
+header .menu_bar,
+.menu_open,
+.menu_openbar {
+  display: none;
+}
+/* header */
+header {
+  width: 100%;
+  background-color: #eeebe4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  position: fixed;
+  z-index: 100;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.18);
+  top: 0;
+  left: 0;
+}
+header h1 img {
+  width: 200px;
+  margin-left: 50px;
+}
+header .menu li {
+  width: 200px;
+  text-align: center;
+}
+/* 한글/영문을 같은 칸에 겹치기 */
+header .menu a {
+  display: grid;
+}
+header .menu a span {
+  grid-area: 1 / 1;
+}
+
+/* 영문: 왼쪽부터 가려져 있음 */
+header .menu .eng {
+  background-color: #eeebe4;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 0.4s ease;
+}
+
+/* 호버 시 왼쪽 → 오른쪽으로 드러남 */
+header .menu li:hover .eng {
+  clip-path: inset(0 0 0 0);
+  font-weight: bold;
+}
+header .menu {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  font-size: 20px;
+}
+header ul:nth-of-type(2) {
+  display: flex;
+  gap: 30px;
+  margin-right: 50px;
+}
+header ul:nth-of-type(2) li img {
+  width: 40px;
+}
+/* 아이콘 hover */
+header ul:nth-of-type(2) li:hover {
+  animation: bounce 0.5s ease;
+}
+@keyframes bounce {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  30% {
+    transform: rotate(-30deg);
+  }
+
+  50% {
+    transform: rotate(5deg);
+  }
+
+  70% {
+    transform: rotate(30deg);
+  }
+
+  100% {
+    transform: rotate(5deg);
+  }
+}
+/* VISUAL */
+#visual {
+  width: 100%;
+  background-image: url(../img/courses/visual.png);
+  object-fit: cover;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 320px;
+  margin-top: 100px;
+}
+#visual ul {
+  width: 80%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 0px auto;
+  padding-top: 80px;
+  /* position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); */
+  gap: 30px;
+}
+#visual ul li {
+  width: calc((100% - 120px) / 5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+/* 수업 선택 */
+
+#visual ul li {
+  border: 0.15px solid #60a1d9;
+  height: 50px;
+  color: #60a1d9;
+}
+
+/* 수업 선택됨 */
+#visual ul li:first-child {
+  background-color: #c0c960;
+  color: #eaf3fc;
+  border: 2px solid #c0c960;
+}
+/* con01 */
+#con01 {
+  width: 100%;
+  background-color: #f0ede7;
+  padding: 150px;
+}
+#con01 .title {
+  padding: 0px 0px 90px 20px;
+}
+#con01 .title p:first-child {
+  font-size: 18px;
+}
+#con01 .title h2 {
+  font-size: 50px;
+}
+/* 원 */
+#con01 .circle {
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 80px;
+  cursor: pointer;
+}
+#con01 .circle .green {
+  width: 180px;
+  height: 180px;
+  color: #c0c960;
+  border: 2px solid #a4cf4a;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#con01 .circle .blue {
+  width: 180px;
+  height: 180px;
+  color: #60a1d9;
+  border: 2px solid #8db6c8;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#con01 .circle .red {
+  width: 180px;
+  height: 180px;
+  color: #d54c16;
+  border: 2px solid #d54c16;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* 원 호버 */
+#con01 .circle .green:hover {
+  background-color: #a4cf4a;
+  color: white;
+  animation: bigger 0.9s ease;
+}
+#con01 .circle .blue:hover {
+  background-color: #8db6c8;
+  color: white;
+  animation: bigger 0.9s ease;
+}
+#con01 .circle .red:hover {
+  background-color: #d54c16;
+  color: white;
+  animation: bigger 0.9s ease;
+}
+@keyframes bigger {
+  0% {
+    transform: scale(100%);
+  }
+
+  50% {
+    transform: scale(120%);
+  }
+  70% {
+    transform: scale(110%);
+  }
+  100% {
+    transform: scale(100%);
+  }
+}
+#con01 .circle i {
+  color: #303521;
+}
+/* 설명 */
+#con01 .line01,
+.line02,
+.line03 {
+  border-bottom: 2px solid #303521;
+  width: 10%;
+  height: 50px;
+}
+#con01 .txt h3 {
+  font-size: 22px;
+  margin: 20px 0px;
+}
+/* 제목 제이쿼리 */
+#con01 .title {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 0.6s ease;
+  display: inline-block;
+}
+#con01 .title.active {
+  clip-path: inset(0 0 0 0);
+}
+
+/* con02 */
+#con02 {
+  width: 100%;
+  background-image: url(../img/courses/con02.jpg);
+  object-fit: cover;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 320px;
+}
+#con02 p {
+  font-size: 20px;
+  letter-spacing: -2px;
+  color: white;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  padding-top: 160px;
+}
+/* footer */
+footer {
+  width: 100%;
+  background-color: #eeebe4;
+  text-align: center;
+}
+footer h5 img {
+  width: 50px;
+  padding-top: 50px;
+}
+footer ul {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin: 50px 0px;
+}
+footer ul img {
+  width: 50px;
+}
+footer p span {
+  font-weight: bold;
+}
+footer p:nth-of-type(2) {
+  font-weight: bold;
+}
+footer p:last-child {
+  padding: 50px 0px;
+}
+footer p {
+  margin-bottom: 5px;
+  font-size: 13px;
+}
