@@ -3,12 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>어바이브 잉글리시 | 수업 소개 | 일반 영어회화</title>
+    <title>어바이브 잉글리시 | TOEIC</title>
     <!-- 제이쿼리 / css -->
-    <link rel="stylesheet" href="css/course01.일반영어회화.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11.1.15/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.15/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="css/course03.TOEIC.css" />
     <script src="js/jquery-4.0.0.min.js"></script>
 
-    <script src="js/index.js"></script>
+    <script src="js/courses.js"></script>
     <!-- 폰트어썸 -->
     <link
       rel="stylesheet"
@@ -24,5 +29,243 @@
       rel="stylesheet"
     />
   </head>
-  <body></body>
+  <body>
+    <header>
+      <h1>
+        <a href="index.html"> <img src="img/logo.png" alt="로고" /></a>
+      </h1>
+      <ul class="menu">
+        <li>
+          <a href="notice.html">
+            <span class="kr">공지사항</span>
+            <span class="eng">NOTICE</span>
+          </a>
+        </li>
+        <li>
+          <a href="aboutus.html">
+            <span class="kr">학원소개</span>
+            <span class="eng">ABOUT US</span>
+          </a>
+        </li>
+        <li>
+          <a href="course01.일반영어회화.html">
+            <span class="kr">수업안내</span>
+            <span class="eng">COURSES</span>
+          </a>
+        </li>
+        <li>
+          <a href="contact.html">
+            <span class="kr">운영정보</span>
+            <span class="eng">CONTACT</span>
+          </a>
+        </li>
+      </ul>
+
+      <ul>
+        <li>
+          <a href="https://blog.naver.com/avibeenglish">
+            <img src="img/아이콘/blog.png" alt="블로그" />
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/avibeenglish/">
+            <img src="img/아이콘/instargram.png" alt="인스타" />
+          </a>
+        </li>
+        <li>
+          <a href="https://pf.kakao.com/_WWmwX">
+            <img src="img/아이콘/kakaotalk.png" alt="카톡" />
+          </a>
+        </li>
+      </ul>
+
+      <!-- header미디어쿼리 -->
+      <div class="menu_bar">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <div class="menu_open">
+        <ul>
+          <li>
+            <a href="notice.html">NOTICE</a>
+          </li>
+          <li>
+            <a href="aboutus.html">ABOUT US</a>
+          </li>
+          <li>
+            <a href="course01.일반영어회화.html">COURSES</a>
+          </li>
+          <li>
+            <a href="contact.html">CONTACT</a>
+          </li>
+        </ul>
+      </div>
+      <div class="menu_openbar">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </div>
+      <!-- header미디어쿼리 -->
+    </header>
+    <div id="visual">
+      <button type="button" class="menu-arrow menu-prev" aria-label="이전">
+        ‹
+      </button>
+      <div class="swiper menuSwiper">
+        <ul class="swiper-wrapper">
+          <li class="swiper-slide">
+            <a href="course01.일반영어회화.html"
+              ><div class="course01">
+                <p>General English</p>
+                <p>일반 영어회화</p>
+              </div></a
+            >
+          </li>
+          <li class="swiper-slide">
+            <a href="course02.비즈니스영어.html"
+              ><div class="course02">
+                <p>Business English</p>
+                <p>비즈니스 영어</p>
+              </div></a
+            >
+          </li>
+          <li class="swiper-slide">
+            <a href="course03.토익.html"
+              ><div class="course03">
+                <p>TOEIC</p>
+                <p>토익</p>
+              </div></a
+            >
+          </li>
+          <li class="swiper-slide">
+            <a href="course04.토익스피킹.html"
+              ><div class="course04">
+                <p>TOEIC SPEAKING</p>
+                <p>토익스피킹</p>
+              </div></a
+            >
+          </li>
+          <li class="swiper-slide">
+            <a href="course05.토플.html"
+              ><div class="course05">
+                <p>TOEFL</p>
+                <p>토플</p>
+              </div></a
+            >
+          </li>
+          <li class="swiper-slide">
+            <a href="course06.오픽.html"
+              ><div class="course06">
+                <p>OPIC</p>
+                <p>오픽</p>
+              </div></a
+            >
+          </li>
+          <li class="swiper-slide">
+            <a href="course07.아이엘츠.html"
+              ><div class="course07">
+                <p>IELTS</p>
+                <p>아이엘츠</p>
+              </div></a
+            >
+          </li>
+          <li class="swiper-slide">
+            <a href="course08.det.html"
+              ><div class="course08"><p>D.E.T</p></div></a
+            >
+          </li>
+          <li class="swiper-slide">
+            <a href="course09.g-telp.html"
+              ><div class="course09"><p>G-TELP</p></div></a
+            >
+          </li>
+        </ul>
+      </div>
+      <button type="button" class="menu-arrow menu-next" aria-label="다음">
+        ›
+      </button>
+    </div>
+    <div id="con01">
+      <div class="title">
+        <p>03</p>
+        <h2>TOEIC</h2>
+        <p>토익</p>
+      </div>
+      <!-- 원 -->
+      <div class="circle">
+        <div class="green">
+          <p>목표점수맞춤</p>
+        </div>
+        <i class="fa-solid fa-plus"></i>
+        <div class="blue">
+          <p>핵심 문법·유형별 전략</p>
+        </div>
+        <i class="fa-solid fa-plus"></i>
+        <div class="red">
+          <p>취약점 집중 보완</p>
+        </div>
+      </div>
+      <!-- 설명 -->
+      <div class="txt">
+        <div class="line01"></div>
+        <h3>목표 점수 맞춤</h3>
+        <p>
+          현재 영어 수준과 목표 점수를 고려하여 LC 및 RC 맞춤형 수업을
+          진행합니다.
+        </p>
+
+        <div class="line02"></div>
+        <h3>핵심 문법·유형별 전략</h3>
+        <p>핵심 문법과 어휘, 문제 유형별 전략을 익힙니다.</p>
+
+        <div class="line03"></div>
+        <h3>취약점 집중 보완</h3>
+        <p>개인별 취약점을 파악하여 집중적으로 보완합니다.</p>
+      </div>
+    </div>
+    <!-- con02 -->
+    <div id="con02">
+      <p>
+        모든 수업은 성인 전문 1:1 맞춤형 수업으로 진행되며, <br />
+        수강생 개개인의 영어 수준과 학습 목적, 목표에 맞춰 커리큘럼을
+        설계합니다.
+      </p>
+    </div>
+    <footer>
+      <h5>
+        <a href="index.html"> <img src="img/logo_crop.gif" alt="로고" /></a>
+      </h5>
+      <ul>
+        <li>
+          <a href="https://blog.naver.com/avibeenglish">
+            <img src="img/아이콘/footer_blog.png" />
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/avibeenglish/">
+            <img src="img/아이콘/footer_insta.png" />
+          </a>
+        </li>
+        <li>
+          <a href="https://pf.kakao.com/_WWmwX">
+            <img src="img/아이콘/footer_kakao.png" />
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://map.naver.com/p/entry/place/2035577198?placePath=%2Fticket%3Fentry%3Dpll%26fromNxList%3Dtrue%26from%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031534%26locale%3Dko%26svcName%3Dmap_pcv5&placeSearchOption=entry%3Dpll%26fromNxList%3Dtrue&searchType=place&c=15.00,0,0,0,dh"
+          >
+            <img src="img/아이콘/footer_link.png" />
+          </a>
+        </li>
+      </ul>
+      <p>
+        <span>대표</span> 김지안 ｜ <span>이메일</span> avibeenglish@naver.com
+        ｜<span>학원등록번호</span> 제6896호
+      </p>
+      <p>경기 고양시 덕양구 꽃마을로 4, 향동 퍼스트타워 611호</p>
+      <p><span>운영시간</span> 평일 11:00 - 21:00 (주말·공휴일 휴무)</p>
+      <p>
+        <span>문의 전화: 0507-1306-7060</span>
+      </p>
+      <p>ⓒ 2026 Avibe English. All rights reserved.</p>
+    </footer>
+  </body>
 </html>

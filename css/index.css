@@ -161,7 +161,7 @@ header .menu_open {
 
   #visual .visual_video {
     width: 100%;
-    height: 700px;
+    height: 400px;
   }
   #visual video {
     width: 100%;
@@ -180,9 +180,9 @@ header .menu_open {
   }
   #visual .visual_txt_kr {
     position: absolute;
-    top: 60%;
+    top: 80%;
     left: 50%;
-    transform: translate(-50%, -60%);
+    transform: translate(-50%, -80%);
     color: #e5ded6;
     text-align: center;
     z-index: 11;
@@ -205,9 +205,9 @@ header .menu_open {
   /* 비주얼 셋인터벌 setinterval */
   #visual .visual_txt_eng {
     position: absolute;
-    top: 60%;
+    top: 80%;
     left: 50%;
-    transform: translate(-50%, -60%);
+    transform: translate(-50%, -80%);
     color: #e5ded6;
     text-align: center;
     z-index: 11;
@@ -741,7 +741,7 @@ header .menu_open {
     object-fit: cover;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 800px;
+    height: 600px;
   }
 
   #con04 .insta_box {
@@ -750,8 +750,7 @@ header .menu_open {
     border-radius: 25px;
     margin: 0px auto;
     height: 70%;
-    margin-top: 4vw;
-    margin-bottom: 10vw;
+    margin-top: 10vw;
     overflow: hidden;
   }
   #con04 .insta_top {
@@ -1004,15 +1003,15 @@ header .menu_open {
   }
   #con04 .alarm01 {
     position: absolute;
-    top: 40%;
+    top: 60%;
     left: 0%;
-    transform: translate(-0%, -40%);
+    transform: translate(-0%, -60%);
   }
   #con04 .alarm02 {
     position: absolute;
-    top: 55%;
+    top: 85%;
     right: 5%;
-    transform: translate(-5%, -55%);
+    transform: translate(-5%, -85%);
   }
   /* 알람 스크롤 제이쿼리 */
   #con04 .alarm01 {
@@ -3347,22 +3346,60 @@ header .menu_open {
   }
 }
 
+/* 시계 조정 */
 @media (max-width: 768px) {
-  #con05 {
-    height: auto !important;
+  #con04 {
+    height: auto;
     display: flow-root;
-    padding-bottom: 100px;
+    padding-bottom: 60px;
   }
-  #con05 .map,
-  #con05 .map_img,
-  #con05 .map_detail {
-    position: static !important;
-    float: none !important;
-    height: auto !important;
+  /* 시계, 박스, 알림의 공통 기준 */
+  #con04 .con04_inner {
+    position: relative;
+    width: 320px;
+    margin: 0 auto;
   }
-  footer {
-    position: static !important;
-    margin-top: 0 !important;
-    clear: both;
+  #con04 .insta_box {
+    width: 260px;
+    height: auto;
+    margin: 20px auto 0;
+  }
+
+  /* 알림 */
+  #con04 .alarm01,
+  #con04 .alarm02 {
+    position: absolute;
+    width: 215px;
+  }
+  #con04 .alarm01 {
+    top: 300px;
+    left: -30px;
+    right: auto;
+  }
+  #con04 .alarm02 {
+    top: 440px;
+    right: -20px;
+    left: auto;
+  }
+  #con04 .alarm01_bg,
+  #con04 .alarm02_bg {
+    width: 200px;
+    height: 64px;
+  }
+  #con04 .alarm01_detail,
+  #con04 .alarm02_detail {
+    left: 10px;
+    transform: translateY(-50%);
+    gap: 8px;
+    white-space: nowrap;
+  }
+  #con04 .alarm01 img,
+  #con04 .alarm02 img {
+    width: 36px;
+    height: 36px;
+  }
+  #con04 .alarm01 p,
+  #con04 .alarm02 p {
+    margin-bottom: 4px;
   }
 }

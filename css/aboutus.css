@@ -670,9 +670,9 @@ header .menu_open {
     height: 200px;
     /* z-index: -1; */
     position: absolute;
-    top: 13%;
+    top: 12%;
     left: 51%;
-    transform: translate(-51%, -13%);
+    transform: translate(-51%, -12%);
   }
   /* 숫자 깜빡임 */
   .works_box .one,
@@ -841,7 +841,7 @@ header .menu_open {
   }
   #con03 .FAQ .Q p {
     padding: 15px 0px 0px 25px;
-    font-size: 3.5vh;
+    font-size: 12px;
     text-align: left;
     font-weight: bold;
   }
@@ -856,6 +856,7 @@ header .menu_open {
     transform: translate(-35%, -2%);
     cursor: pointer;
     color: #b9c093;
+    font-size: 13px;
   }
   /* 답변 */
   #con03 .FAQ .A {
@@ -869,7 +870,7 @@ header .menu_open {
     padding: 10px 20px;
   }
   #con03 .FAQ .A p {
-    font-size: 3vh;
+    font-size: 12px;
     text-align: center;
     font-weight: light;
   }
@@ -879,6 +880,7 @@ header .menu_open {
     top: 10%;
     right: 8%;
     color: #b9c093;
+    font-size: 12px;
   }
   /* 네이버 상담 */
   #con03 .naver_go {
