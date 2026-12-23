@@ -70,35 +70,35 @@ $(function () {
   });
   //  강사소개
   //   원장 페이지
-  $("#con02 .card01 li:nth-of-type(1) .more").on("click", function () {
+  $("#con02 .card01 li:nth-of-type(1)").on("click", function () {
     $("#con02 .card02 li:nth-of-type(1)").addClass("on");
   });
   $("#con02 .card02 li:nth-of-type(1) i").on("click", function () {
     $("#con02 .card02 li:nth-of-type(1)").removeClass("on");
   });
   //   강사01
-  $("#con02 .card01 li:nth-of-type(2) .more").on("click", function () {
+  $("#con02 .card01 li:nth-of-type(2)").on("click", function () {
     $("#con02 .card02 li:nth-of-type(2)").addClass("on");
   });
   $("#con02 .card02 li:nth-of-type(2) i").on("click", function () {
     $("#con02 .card02 li:nth-of-type(2)").removeClass("on");
   });
   //   강사02
-  $("#con02 .card01 li:nth-of-type(3) .more").on("click", function () {
+  $("#con02 .card01 li:nth-of-type(3) ").on("click", function () {
     $("#con02 .card02 li:nth-of-type(3)").addClass("on");
   });
   $("#con02 .card02 li:nth-of-type(3) i").on("click", function () {
     $("#con02 .card02 li:nth-of-type(3)").removeClass("on");
   });
   //   강사03
-  $("#con02 .card01 li:nth-of-type(4) .more").on("click", function () {
+  $("#con02 .card01 li:nth-of-type(4) ").on("click", function () {
     $("#con02 .card02 li:nth-of-type(4)").addClass("on");
   });
   $("#con02 .card02 li:nth-of-type(4) i").on("click", function () {
     $("#con02 .card02 li:nth-of-type(4)").removeClass("on");
   });
   // faq
-  $("#con03 .FAQ .Q i").on("click", function () {
+  $("#con03 .FAQ .Q").on("click", function () {
     const li = $(this).closest("li");
 
     li.find(".A").stop().slideDown();
@@ -106,7 +106,7 @@ $(function () {
     li.find(".A i").show();
   });
 
-  $("#con03 .FAQ .A i").on("click", function () {
+  $("#con03 .FAQ .A ").on("click", function () {
     const li = $(this).closest("li");
 
     li.find(".A").stop().slideUp();

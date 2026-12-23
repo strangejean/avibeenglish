@@ -515,7 +515,9 @@ header .menu_open {
     white-space: nowrap;
     border: 0.15px solid #60a1d9;
     color: #60a1d9;
+    cursor: pointer;
   }
+
   /* 수업 선택됨 */
   #visual ul li:first-child {
     background-color: #c0c960;
