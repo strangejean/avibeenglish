@@ -234,6 +234,7 @@ header .menu_open {
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
   }
   /* 원 호버 */
   #con01 .circle .green:hover {
